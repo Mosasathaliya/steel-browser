@@ -47,7 +47,7 @@
     "@mozilla/readability": "^0.5.0",
     "@scalar/fastify-api-reference": "^1.25.116",
     "@types/mime-types": "^2.1.4",
-    "axios": "^1.8.4",
+    "axios": "^1.13.5",
     "chokidar": "^4.0.3",
     "dotenv": "^16.4.7",
     "ejs": "^3.1.10",
